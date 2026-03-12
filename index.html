@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Complete Computer Networks Interactive Notes</title>
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0;font-family:system-ui,Arial}
+body{background:#0f172a;color:#e2e8f0;line-height:1.7}
+header{background:#020617;padding:22px;text-align:center;font-size:28px;font-weight:bold}
+.container{max-width:1100px;margin:auto;padding:25px}
+.slide{display:none}
+.slide.active{display:block}
+.card{background:#1e293b;padding:22px;border-radius:12px;margin-bottom:18px}
+.topic{width:100%;padding:13px;border:none;background:#334155;color:white;border-radius:8px;font-size:16px;text-align:left;margin-top:10px;cursor:pointer}
+.content{display:none;padding:14px;background:#0b1220;border-radius:8px;margin-top:8px}
+.nav{display:flex;justify-content:space-between;margin-top:25px}
+.nav button{padding:10px 20px;border:none;border-radius:8px;background:#38bdf8;font-weight:bold;cursor:pointer}
+.nav button:disabled{opacity:.4;cursor:not-allowed}
+h2{margin-bottom:10px}
+</style>
+</head>
+
+<body>
+
+<header>Computer Networks – Complete Interactive Notes</header>
+
+<div class="container">
+
+<!-- UNIT 1 -->
+<div class="slide active">
+<div class="card">
+<h2>UNIT 1 – INTRODUCTION & PHYSICAL LAYER</h2>
+
+<button class="topic">What is a Computer Network</button>
+<div class="content">
+A computer network is a collection of computers and devices connected together so they can share information and resources. These devices communicate using communication links such as cables, fiber optics, or wireless signals. Networks allow computers to send files, access websites, communicate through email, and share hardware like printers. 
+
+Example: When your laptop connects to WiFi and loads Google, your computer sends a request across the network to Google's server and receives a response.
+</div>
+
+<button class="topic">Uses of Computer Networks</button>
+<div class="content">
+Computer networks are used in many areas of modern life. The most common uses include resource sharing, communication, business operations, and distributed computing.
+
+Examples:
+• Email communication between employees
+• Online banking transactions
+• Video calls through Zoom or Google Meet
+• Cloud storage like Google Drive
+• Online multiplayer games
+
+Businesses rely heavily on networks to connect employees, servers, and databases across multiple locations.
+</div>
+
+<button class="topic">Types of Networks</button>
+<div class="content">
+Networks are categorized based on size and coverage area.
+
+LAN (Local Area Network): A small network inside a home, office, or school.
+Example: WiFi inside your house.
+
+MAN (Metropolitan Area Network): A network covering a city.
+Example: City-wide cable TV network.
+
+WAN (Wide Area Network): A large network covering countries or continents.
+Example: The Internet.
+
+PAN (Personal Area Network): Very small network connecting personal devices.
+Example: Bluetooth connection between phone and smartwatch.
+</div>
+
+<button class="topic">OSI Reference Model</button>
+<div class="content">
+The OSI (Open Systems Interconnection) model explains how data travels across a network using seven layers. Each layer performs a specific function in communication.
+
+Layers of OSI Model:
+1. Physical Layer – Handles hardware transmission of bits
+2. Data Link Layer – Responsible for node to node data transfer
+3. Network Layer – Handles routing and addressing
+4. Transport Layer – Ensures reliable data delivery
+5. Session Layer – Manages sessions between applications
+6. Presentation Layer – Data formatting and encryption
+7. Application Layer – Interface for applications
+
+Example: When you send an email, the message passes through all seven layers before reaching the receiver.
+</div>
+
+<button class="topic">TCP/IP Model</button>
+<div class="content">
+The TCP/IP model is the practical networking model used in the Internet. It contains four layers: Application, Transport, Internet, and Network Access.
+
+Application Layer – HTTP, DNS, FTP
+Transport Layer – TCP and UDP
+Internet Layer – IP addressing and routing
+Network Access Layer – Physical transmission
+
+TCP/IP is simpler than OSI and forms the foundation of modern Internet communication.
+</div>
+
+<button class="topic">Transmission Media</button>
+<div class="content">
+Transmission media refers to the physical path through which data travels between devices.
+
+Guided Media:
+• Twisted Pair Cable
+• Coaxial Cable
+• Fiber Optic Cable
+
+Wireless Media:
+• Radio Waves
+• Microwave
+• Infrared
+
+Example: Fiber optic cables are widely used in high speed internet because they transmit data using light signals.
+</div>
+
+<button class="topic">Switching Techniques</button>
+<div class="content">
+Switching is the method used to move data from source to destination.
+
+Circuit Switching: Dedicated communication path is established.
+Example: Traditional telephone networks.
+
+Packet Switching: Data is broken into packets and sent separately.
+Example: Internet communication.
+
+Message Switching: Entire message sent at once (rarely used today).
+</div>
+
+</div>
+</div>
+
+<!-- UNIT 2 -->
+<div class="slide">
+<div class="card">
+<h2>UNIT 2 – DATA LINK LAYER</h2>
+
+<button class="topic">Design Issues of Data Link Layer</button>
+<div class="content">
+The Data Link Layer ensures reliable communication between two directly connected nodes. It deals with framing, flow control, and error detection.
+
+Responsibilities include:
+• Framing data
+• Physical addressing (MAC address)
+• Error detection
+• Flow control
+
+Example: When two computers communicate on the same WiFi network, the data link layer ensures the data is delivered correctly.
+</div>
+
+<button class="topic">Framing</button>
+<div class="content">
+Framing is the process of dividing data into smaller units called frames. Each frame contains header, data, and trailer information.
+
+Example: If a large file is transmitted, it is broken into smaller frames before sending.
+</div>
+
+<button class="topic">Error Detection and Correction</button>
+<div class="content">
+Data may become corrupted during transmission due to noise. Error detection techniques help identify corrupted data.
+
+Common methods:
+• Parity Check
+• Checksum
+• Cyclic Redundancy Check (CRC)
+
+If an error is detected, the receiver can request retransmission.
+</div>
+
+<button class="topic">Sliding Window Protocol</button>
+<div class="content">
+Sliding window protocol improves efficiency by allowing multiple frames to be sent before receiving acknowledgement.
+
+Example: Instead of sending one frame at a time, the sender sends several frames and waits for acknowledgements.
+</div>
+
+<button class="topic">Multiple Access Protocols</button>
+<div class="content">
+Multiple access protocols allow many devices to share the same communication channel.
+
+Examples:
+ALOHA – Early random access protocol
+CSMA – Carrier Sense Multiple Access
+CSMA/CD – Used in Ethernet networks
+CSMA/CA – Used in wireless networks
+
+These protocols prevent data collisions when multiple devices attempt to transmit simultaneously.
+</div>
+
+<button class="topic">Ethernet</button>
+<div class="content">
+Ethernet is the most widely used LAN technology. It defines how devices communicate in wired networks using MAC addresses.
+
+Common standards include Fast Ethernet and Gigabit Ethernet.
+</div>
+
+</div>
+</div>
+
+<!-- UNIT 3 -->
+<div class="slide">
+<div class="card">
+<h2>UNIT 3 – NETWORK LAYER</h2>
+
+<button class="topic">Network Layer Responsibilities</button>
+<div class="content">
+The network layer is responsible for delivering packets from the source network to the destination network.
+
+Functions:
+• Logical addressing
+• Routing
+• Packet forwarding
+
+Routers operate at this layer.
+</div>
+
+<button class="topic">Routing Algorithms</button>
+<div class="content">
+Routing algorithms determine the best path for data to travel through the network.
+
+Common algorithms:
+• Shortest Path Algorithm
+• Distance Vector Routing
+• Link State Routing
+• Flooding
+• Hierarchical Routing
+
+Example: Internet routers constantly calculate optimal paths to send packets efficiently.
+</div>
+
+<button class="topic">Congestion Control</button>
+<div class="content">
+Congestion occurs when too much traffic overloads the network. Congestion control techniques regulate data transmission to avoid network collapse.
+</div>
+
+<button class="topic">IP Addressing</button>
+<div class="content">
+IP addresses uniquely identify devices on a network.
+
+Example IPv4 Address:
+192.168.1.1
+
+An IPv4 address consists of 32 bits divided into four octets.
+</div>
+
+<button class="topic">Subnetting and CIDR</button>
+<div class="content">
+Subnetting divides a large network into smaller networks for better management. CIDR notation allows flexible allocation of IP addresses.
+
+Example:
+192.168.1.0/24
+</div>
+
+<button class="topic">ARP and RARP</button>
+<div class="content">
+ARP converts an IP address into a MAC address.
+RARP converts a MAC address into an IP address.
+
+Example: When a computer knows the IP address of another device but needs its MAC address, ARP is used.
+</div>
+
+</div>
+</div>
+
+<!-- UNIT 4 -->
+<div class="slide">
+<div class="card">
+<h2>UNIT 4 – TRANSPORT LAYER</h2>
+
+<button class="topic">Transport Layer Services</button>
+<div class="content">
+The transport layer provides end to end communication between processes running on different machines.
+
+Functions include:
+• Segmentation
+• Flow control
+• Error control
+• Port addressing
+</div>
+
+<button class="topic">Connection Establishment</button>
+<div class="content">
+Before transmitting data, a connection may be established between sender and receiver.
+
+Example: TCP uses a three way handshake to establish connection.
+</div>
+
+<button class="topic">Connection Release</button>
+<div class="content">
+Once communication is complete, the connection must be terminated safely so resources can be released.
+</div>
+
+<button class="topic">UDP Protocol</button>
+<div class="content">
+UDP (User Datagram Protocol) is a connectionless protocol. It is fast but does not guarantee reliable delivery.
+
+Used in:
+• Video streaming
+• Online gaming
+• Voice communication
+</div>
+
+<button class="topic">TCP Protocol</button>
+<div class="content">
+TCP (Transmission Control Protocol) ensures reliable data delivery using acknowledgements and retransmissions.
+
+Features:
+• Reliable communication
+• Flow control
+• Congestion control
+
+Example: Web browsing uses TCP.
+</div>
+
+<button class="topic">TCP Congestion Control</button>
+<div class="content">
+TCP uses algorithms such as slow start and congestion avoidance to prevent network overload.
+</div>
+
+</div>
+</div>
+
+<!-- UNIT 5 -->
+<div class="slide">
+<div class="card">
+<h2>UNIT 5 – APPLICATION LAYER</h2>
+
+<button class="topic">Application Layer Overview</button>
+<div class="content">
+The application layer provides services directly to user applications such as browsers, email clients, and file transfer programs.
+</div>
+
+<button class="topic">Client Server Model</button>
+<div class="content">
+In the client server model, the client sends a request and the server processes the request and sends a response.
+
+Example: A web browser requesting a webpage from a web server.
+</div>
+
+<button class="topic">HTTP Protocol</button>
+<div class="content">
+HTTP (Hypertext Transfer Protocol) is used for communication between web browsers and web servers.
+
+Example: When you open a website, your browser sends an HTTP request and the server responds with HTML content.
+</div>
+
+<button class="topic">E-mail Protocols</button>
+<div class="content">
+Email communication uses several protocols:
+• SMTP – sending emails
+• POP3 – retrieving emails
+• IMAP – accessing emails from server
+</div>
+
+<button class="topic">DNS</button>
+<div class="content">
+DNS (Domain Name System) converts domain names into IP addresses.
+
+Example:
+google.com → 142.250.183.206
+</div>
+
+<button class="topic">TELNET</button>
+<div class="content">
+TELNET is a protocol used for remote login to servers and network devices.
+
+Example: System administrators can control servers remotely using TELNET.
+</div>
+
+</div>
+</div>
+
+<div class="nav">
+<button id="prev">Previous</button>
+<button id="next">Next</button>
+</div>
+
+</div>
+
+<script>
+const slides=document.querySelectorAll('.slide')
+let index=0
+const prev=document.getElementById('prev')
+const next=document.getElementById('next')
+
+function show(){
+slides.forEach((s,i)=>s.classList.toggle('active',i===index))
+prev.disabled=index===0
+next.disabled=index===slides.length-1
+}
+
+prev.onclick=()=>{index--;show()}
+next.onclick=()=>{index++;show()}
+
+document.querySelectorAll('.topic').forEach(btn=>{
+btn.onclick=()=>{
+let c=btn.nextElementSibling
+c.style.display=c.style.display==='block'?'none':'block'
+}
+})
+
+show()
+</script>
+
+</body>
+</html>
